@@ -7,35 +7,51 @@
 <title>Bloodline Movies | Stories Without Borders</title>
 <style>
 *{box-sizing:border-box}
-body{margin:0;background:#090909;color:white;font-family:Arial,sans-serif}
-header{padding:20px 6%;display:flex;justify-content:space-between;align-items:center;background:#111;border-bottom:1px solid #333}
-.logo{font-size:21px;font-weight:bold;color:#e52332}
-.logo span{color:#d5b15b}
-nav a{color:white;text-decoration:none;margin-left:14px;font-size:12px}
-.hero{padding:90px 7%;min-height:390px;background:linear-gradient(90deg,#080808 10%,#171010 65%,#300d12)}
-.hero small{color:#d5b15b;letter-spacing:3px}
-.hero h1{font-size:43px;margin:18px 0 10px}
-.hero h1 span{color:#e52332}
-.hero p{color:#ccc;max-width:440px;line-height:1.7}
-.btn{display:inline-block;background:#e52332;color:white;padding:13px 22px;border-radius:4px;text-decoration:none;font-weight:bold;margin-top:15px}
+body{margin:0;background:#080808;color:#fff;font-family:Arial,sans-serif}
+header{height:75px;background:#111;display:flex;align-items:center;justify-content:space-between;padding:0 6%;border-bottom:1px solid #292929;position:sticky;top:0;z-index:10}
+.logo{font-size:21px;font-weight:900;color:#e32636}
+.logo span{color:#d6b65c}
+nav{display:flex;gap:20px}
+nav a{color:#ddd;text-decoration:none;font-size:13px}
+nav a:hover{color:#e32636}
+.hero{min-height:420px;padding:85px 7%;background:linear-gradient(90deg,#090909 15%,#260c10 75%,#090909)}
+.tag{color:#d6b65c;letter-spacing:3px;font-size:11px}
+.hero h1{font-size:52px;max-width:600px;margin:20px 0 12px}
+.hero h1 span{color:#e32636}
+.hero p{color:#ccc;max-width:460px;line-height:1.7}
+.btn{display:inline-block;background:#e32636;color:white;padding:14px 24px;text-decoration:none;border-radius:4px;font-weight:bold;margin-top:15px;border:0;cursor:pointer}
 section{padding:30px 6%}
-h2{font-size:22px;border-left:4px solid #e52332;padding-left:12px}
-.cards{display:grid;grid-template-columns:repeat(4,1fr);gap:15px}
-.movie{background:#191919;border-radius:7px;overflow:hidden}
-.poster{height:170px;display:flex;align-items:center;justify-content:center;font-size:35px;background:linear-gradient(145deg,#4a1018,#171717)}
-.movie h3{font-size:14px;padding:0 10px}
-.movie p{font-size:12px;color:#aaa;padding:0 10px 10px}
-.feature{background:#151515;padding:30px;border-radius:8px;margin:18px 0}
-.feature h2{border:0;padding:0;color:#d5b15b}
-.feature p{color:#ccc;line-height:1.6}
-footer{text-align:center;padding:35px;background:#111;color:#999;font-size:13px}
-@media(max-width:650px){
-nav{display:flex;gap:8px;flex-wrap:wrap}
-nav a{margin:0;font-size:10px}
+.heading{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap}
+h2{font-size:21px;border-left:4px solid #e32636;padding-left:12px}
+.search{background:#171717;border:1px solid #444;color:white;padding:12px;border-radius:5px;width:220px}
+.filters{display:flex;gap:9px;flex-wrap:wrap;margin:15px 0}
+.filters button{background:#222;color:#ddd;border:1px solid #444;padding:9px 14px;border-radius:20px;cursor:pointer}
+.filters button.active{background:#e32636;border-color:#e32636;color:white}
+.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.card{background:#171717;border-radius:7px;overflow:hidden;transition:.2s}
+.card:hover{transform:translateY(-4px)}
+.poster{height:190px;display:flex;align-items:center;justify-content:center;text-align:center;font-size:40px;background:linear-gradient(145deg,#701522,#171717)}
+.poster small{display:block;font-size:12px;color:#ddd}
+.info{padding:12px}
+.info h3{font-size:15px;margin:4px 0 9px}
+.info p{font-size:12px;color:#aaa;margin:0}
+.tag-label{font-size:10px;color:#d6b65c}
+.feature{background:#151515;border:1px solid #292929;padding:30px;border-radius:8px;margin:15px 0}
+.feature h2{border:0;padding:0;color:#d6b65c}
+.feature p{color:#ccc;line-height:1.7}
+footer{background:#111;text-align:center;padding:35px 15px;color:#999;font-size:13px;margin-top:30px}
+footer strong{color:#e32636}
+.empty{color:#aaa;padding:20px;display:none}
+@media(max-width:700px){
+header{padding:0 4%;height:auto;min-height:70px;flex-wrap:wrap;gap:10px;padding-top:15px;padding-bottom:15px}
+nav{gap:12px;flex-wrap:wrap}
+nav a{font-size:11px}
 .hero{padding:65px 7%}
-.hero h1{font-size:34px}
-.cards{grid-template-columns:repeat(2,1fr)}
-.poster{height:140px}
+.hero h1{font-size:38px}
+.grid{grid-template-columns:repeat(2,1fr);gap:10px}
+.poster{height:145px}
+section{padding:25px 4%}
+.search{width:100%;margin-top:10px}
 }
 </style>
 </head>
@@ -44,58 +60,121 @@ nav a{margin:0;font-size:10px}
 <header>
 <div class="logo">BLOODLINE <span>MOVIES</span></div>
 <nav>
+<a href="#home">Home</a>
 <a href="#cinema">Cinema</a>
 <a href="#discover">Discover</a>
 <a href="#creators">Creators</a>
 </nav>
 </header>
 
-<div class="hero">
-<small>WELCOME TO A NEW WORLD OF ENTERTAINMENT</small>
-<h1>STORIES <span>WITHOUT</span><br>BORDERS.</h1>
-<p>Discover incredible movies, inspiring stories and creative talent from around the world. Your entertainment journey starts here.</p>
-<a class="btn" href="#cinema">EXPLORE MOVIES</a>
+<div class="hero" id="home">
+<div class="tag">THE WORLD OF ENTERTAINMENT</div>
+<h1>STORIES <span>WITHOUT</span> BORDERS.</h1>
+<p>Discover powerful African stories, international movies, unforgettable series and amazing creative talent from around the world.</p>
+<a href="#cinema" class="btn">EXPLORE MOVIES →</a>
 </div>
 
 <section id="cinema">
-<h2> BLOODLINE CINEMA </h2>
-<p style="color:#aaa">Big stories. Amazing entertainment.</p>
-<div class="cards">
-<div class="movie"><div class="poster">🎬</div><h3>Nollywood Collection</h3><p>African stories and cinema</p></div>
-<div class="movie"><div class="poster">🌍</div><h3>International Films</h3><p>Stories from around the world</p></div>
-<div class="movie"><div class="poster">🎭</div><h3>Drama & Romance</h3><p>Stories that touch the heart</p></div>
-<div class="movie"><div class="poster">🔥</div><h3>Action & Thriller</h3><p>Adventure and excitement</p></div>
+<div class="heading">
+<h2>BLOODLINE CINEMA</h2>
+<input class="search" id="search" placeholder="Search movies..." oninput="filterMovies()">
 </div>
+<div class="filters">
+<button class="active" onclick="setFilter('All',this)">All</button>
+<button onclick="setFilter('African',this)">African</button>
+<button onclick="setFilter('Action',this)">Action</button>
+<button onclick="setFilter('Drama',this)">Drama</button>
+<button onclick="setFilter('Romance',this)">Romance</button>
+<button onclick="setFilter('Premium',this)">Premium</button>
+</div>
+<div class="grid" id="movieGrid">
+<div class="card" data-category="African Drama">
+<div class="poster">🎬</div>
+<div class="info"><span class="tag-label">AFRICAN CINEMA</span><h3>African Stories</h3><p>Drama · Nollywood collection</p></div>
+</div>
+<div class="card" data-category="Action Premium">
+<div class="poster">🔥</div>
+<div class="info"><span class="tag-label">PREMIUM</span><h3>Action World</h3><p>Action · International</p></div>
+</div>
+<div class="card" data-category="Romance Drama">
+<div class="poster">❤️</div>
+<div class="info"><span class="tag-label">FREE COLLECTION</span><h3>Love & Life</h3><p>Romance · Drama</p></div>
+</div>
+<div class="card" data-category="African Premium">
+<div class="poster">🌍</div>
+<div class="info"><span class="tag-label">PREMIUM</span><h3>Global Cinema</h3><p>International films</p></div>
+</div>
+<div class="card" data-category="Drama African">
+<div class="poster">🎭</div>
+<div class="info"><span class="tag-label">AFRICAN STORIES</span><h3>Family Stories</h3><p>Drama · Family</p></div>
+</div>
+<div class="card" data-category="Action">
+<div class="poster">⚡</div>
+<div class="info"><span class="tag-label">FREE COLLECTION</span><h3>Adventure Zone</h3><p>Action · Adventure</p></div>
+</div>
+<div class="card" data-category="Romance Premium">
+<div class="poster">💛</div>
+<div class="info"><span class="tag-label">PREMIUM</span><h3>Heart Stories</h3><p>Romance · Love</p></div>
+</div>
+<div class="card" data-category="African">
+<div class="poster">🎥</div>
+<div class="info"><span class="tag-label">AFRICAN CINEMA</span><h3>New Voices</h3><p>Independent films</p></div>
+</div>
+</div>
+<p class="empty" id="empty">No matching movies found.</p>
 </section>
 
 <section id="discover">
 <div class="feature">
 <h2>BLOODLINE DISCOVER</h2>
-<p>Explore short films, comedy, interviews, behind-the-scenes videos and fresh creative content.</p>
-<a class="btn" href="#creators">DISCOVER MORE</a>
+<p>Short films, comedy, interviews, behind-the-scenes moments and fresh entertainment from creative people around the world.</p>
+<a class="btn" href="#creators">EXPLORE DISCOVER</a>
 </div>
 </section>
 
 <section id="creators">
 <div class="feature">
 <h2>BLOODLINE CREATORS</h2>
-<p>Are you an actor, filmmaker, comedian or content creator? This is your opportunity to share your talent with a global audience.</p>
-<a class="btn" href="mailto:contact@bloodlinemovies.com">BECOME A CREATOR</a>
+<p>Are you an actor, filmmaker, comedian or content creator? We want to give your talent a platform to reach the world.</p>
+<a class="btn" href="mailto:contact@bloodlinemovies.com?subject=Bloodline%20Creators%20Registration">JOIN OUR CREATIVE COMMUNITY</a>
 </div>
 </section>
 
 <section>
 <div class="feature">
 <h2>FREE & PREMIUM ENTERTAINMENT</h2>
-<p>Our vision is to bring audiences and filmmakers together through accessible entertainment and exciting premium experiences.</p>
+<p>Enjoy a growing entertainment catalogue with free and premium viewing experiences. Our vision is to connect filmmakers and audiences across borders.</p>
 </div>
 </section>
 
 <footer>
-<strong style="color:#e52332">BLOODLINE MOVIES</strong>
+<strong>BLOODLINE MOVIES</strong>
 <p>Stories Without Borders.</p>
 <p>© 2026 Bloodline Movies. All Rights Reserved.</p>
+<p>Made for movie lovers around the world.</p>
 </footer>
 
+<script>
+let currentFilter="All";
+function setFilter(category,button){
+currentFilter=category;
+document.querySelectorAll(".filters button").forEach(b=>b.classList.remove("active"));
+button.classList.add("active");
+filterMovies();
+}
+function filterMovies(){
+let query=document.getElementById("search").value.toLowerCase();
+let cards=document.querySelectorAll(".card");
+let count=0;
+cards.forEach(card=>{
+let matchesCategory=currentFilter==="All"||card.dataset.category.includes(currentFilter);
+let matchesSearch=card.innerText.toLowerCase().includes(query);
+let show=matchesCategory&&matchesSearch;
+card.style.display=show?"block":"none";
+if(show)count++;
+});
+document.getElementById("empty").style.display=count?"none":"block";
+}
+</script>
 </body>
 </html>
