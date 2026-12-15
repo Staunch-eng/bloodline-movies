@@ -1,0 +1,115 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Bloodline Movies | Creator Portal</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#090909;color:#fff;font-family:Arial,sans-serif}
+header{padding:20px;background:#151515;border-bottom:2px solid #a81717;text-align:center}
+.logo{color:#e6b84a;font-size:24px;font-weight:bold}
+header p{color:#aaa}
+main{max-width:850px;margin:35px auto;padding:15px}
+h2,h3{color:#e6b84a}
+.panel{background:#171717;border:1px solid #393939;border-radius:12px;padding:24px;margin-bottom:20px}
+input{width:100%;padding:13px;margin:8px 0 17px;background:#090909;border:1px solid #555;border-radius:6px;color:white}
+label{color:#ddd}
+button{padding:12px 20px;background:#a81717;color:white;border:0;border-radius:6px;cursor:pointer;margin:5px 5px 5px 0}
+button:hover{background:#d52a2a}
+.secondary{background:#444}
+.tabs{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:20px}
+.hidden{display:none}
+.stat{background:#222;padding:17px;border-radius:8px;margin:7px 0}
+.stat strong{display:block;color:#e6b84a;font-size:22px;margin-top:7px}
+.status{color:#e6b84a}
+.note{color:#aaa;font-size:13px;line-height:1.6}
+footer{text-align:center;color:#888;padding:25px}
+</style>
+</head>
+<body>
+<header>
+<div class="logo">BLOODLINE MOVIES</div>
+<p>CREATOR PORTAL | Stories Without Borders</p>
+</header>
+
+<main>
+<div id="auth">
+<div class="panel">
+<h2>Welcome to Your Creator Portal</h2>
+<p>Join our global community of filmmakers, actors and content creators.</p>
+<div class="tabs">
+<button onclick="showTab('login')">Creator Login</button>
+<button onclick="showTab('signup')">Create Account</button>
+</div>
+
+<div id="login">
+<h3>Creator Login</h3>
+<label>Email Address</label>
+<input type="email" placeholder="Enter your email">
+<label>Password</label>
+<input type="password" placeholder="Enter your password">
+<button onclick="previewLogin()">Login Preview</button>
+</div>
+
+<div id="signup" class="hidden">
+<h3>Create Your Creator Account</h3>
+<label>Full Name</label>
+<input type="text" placeholder="Your full name">
+<label>Email Address</label>
+<input type="email" placeholder="Your email">
+<label>Create Password</label>
+<input type="password" placeholder="Create a password">
+<button onclick="previewSignup()">Sign Up Preview</button>
+</div>
+<p class="note">Demonstration only. Real accounts, secure passwords and login will be activated after backend integration.</p>
+</div>
+</div>
+
+<div id="dashboard" class="hidden">
+<div class="panel">
+<h2>Welcome, Creator! 🎬</h2>
+<p>Your Bloodline Movies creator dashboard.</p>
+<div class="stat">Submitted Content<strong>0</strong></div>
+<div class="stat">Approved Content<strong>0</strong></div>
+<div class="stat">Pending Review<strong>0</strong></div>
+<div class="stat">Estimated Earnings<strong>₦0.00</strong></div>
+</div>
+
+<div class="panel">
+<h3>My Submissions</h3>
+<p>No content submitted yet.</p>
+<p class="status">Submission status: No submissions</p>
+<button onclick="alert('Content submission will be activated after backend integration.')">Submit New Content</button>
+</div>
+
+<div class="panel">
+<h3>My Earnings</h3>
+<p>Your eligible earnings and payment records will appear here once monetization is activated.</p>
+</div>
+
+<button class="secondary" onclick="logout()">Return to Login Preview</button>
+</div>
+</main>
+
+<footer>© 2026 Bloodline Movies. All rights reserved.</footer>
+
+<script>
+function showTab(tab){
+document.getElementById('login').classList.toggle('hidden',tab!=='login');
+document.getElementById('signup').classList.toggle('hidden',tab!=='signup');
+}
+function previewLogin(){
+alert('This is a visual preview. Secure login is not connected yet.');
+}
+function previewSignup(){
+alert('This is a visual preview. Account registration is not connected yet.');
+}
+function logout(){
+document.getElementById('dashboard').classList.add('hidden');
+document.getElementById('auth').classList.remove('hidden');
+}
+</script>
+</body>
+</html>
