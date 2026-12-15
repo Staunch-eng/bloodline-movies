@@ -3,55 +3,66 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Bloodline Movies | Stories Without Borders</title>
 <style>
 *{box-sizing:border-box}
-body{margin:0;background:#080808;color:#fff;font-family:Arial,sans-serif}
-header{height:75px;background:#111;display:flex;align-items:center;justify-content:space-between;padding:0 6%;border-bottom:1px solid #292929;position:sticky;top:0;z-index:10}
-.logo{font-size:21px;font-weight:900;color:#e32636}
+body{margin:0;background:#080808;color:white;font-family:Arial,sans-serif}
+header{background:#111;padding:20px 6%;display:flex;justify-content:space-between;align-items:center;position:sticky;top:0;z-index:5;border-bottom:1px solid #333}
+.logo{font-size:20px;font-weight:bold;color:#e32636}
 .logo span{color:#d6b65c}
-nav{display:flex;gap:20px}
-nav a{color:#ddd;text-decoration:none;font-size:13px}
-nav a:hover{color:#e32636}
-.hero{min-height:420px;padding:85px 7%;background:linear-gradient(90deg,#090909 15%,#260c10 75%,#090909)}
-.tag{color:#d6b65c;letter-spacing:3px;font-size:11px}
-.hero h1{font-size:52px;max-width:600px;margin:20px 0 12px}
+nav{display:flex;gap:16px}
+nav a{color:white;text-decoration:none;font-size:13px}
+.hero{padding:75px 7%;background:linear-gradient(90deg,#080808,#310d13);min-height:350px}
+.hero small{color:#d6b65c;letter-spacing:3px}
+.hero h1{font-size:43px;max-width:600px}
 .hero h1 span{color:#e32636}
-.hero p{color:#ccc;max-width:460px;line-height:1.7}
-.btn{display:inline-block;background:#e32636;color:white;padding:14px 24px;text-decoration:none;border-radius:4px;font-weight:bold;margin-top:15px;border:0;cursor:pointer}
-section{padding:30px 6%}
+.hero p{color:#ccc;line-height:1.7;max-width:470px}
+.btn{display:inline-block;padding:13px 22px;background:#e32636;color:white;border:0;border-radius:4px;text-decoration:none;font-weight:bold;cursor:pointer}
+section{padding:28px 6%}
 .heading{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap}
 h2{font-size:21px;border-left:4px solid #e32636;padding-left:12px}
-.search{background:#171717;border:1px solid #444;color:white;padding:12px;border-radius:5px;width:220px}
-.filters{display:flex;gap:9px;flex-wrap:wrap;margin:15px 0}
-.filters button{background:#222;color:#ddd;border:1px solid #444;padding:9px 14px;border-radius:20px;cursor:pointer}
-.filters button.active{background:#e32636;border-color:#e32636;color:white}
-.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
-.card{background:#171717;border-radius:7px;overflow:hidden;transition:.2s}
-.card:hover{transform:translateY(-4px)}
-.poster{height:190px;display:flex;align-items:center;justify-content:center;text-align:center;font-size:40px;background:linear-gradient(145deg,#701522,#171717)}
-.poster small{display:block;font-size:12px;color:#ddd}
+.search{padding:12px;background:#171717;color:white;border:1px solid #444;border-radius:5px}
+.filters{display:flex;gap:9px;flex-wrap:wrap;margin:18px 0}
+.filters button{background:#222;color:white;border:1px solid #444;padding:9px 14px;border-radius:20px;cursor:pointer}
+.filters button.active{background:#e32636}
+.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:15px}
+.card{background:#171717;border-radius:7px;overflow:hidden;cursor:pointer}
+.card:hover{outline:1px solid #e32636}
+.poster{height:180px;display:flex;align-items:center;justify-content:center;background:linear-gradient(145deg,#701522,#171717);font-size:45px}
 .info{padding:12px}
-.info h3{font-size:15px;margin:4px 0 9px}
-.info p{font-size:12px;color:#aaa;margin:0}
-.tag-label{font-size:10px;color:#d6b65c}
-.feature{background:#151515;border:1px solid #292929;padding:30px;border-radius:8px;margin:15px 0}
-.feature h2{border:0;padding:0;color:#d6b65c}
+.info h3{font-size:15px}
+.info p{font-size:12px;color:#aaa}
+.tag{font-size:10px;color:#d6b65c}
+.feature{background:#151515;padding:28px;border-radius:8px;margin:15px 0}
+.feature h2{color:#d6b65c;border:0;padding:0}
 .feature p{color:#ccc;line-height:1.7}
-footer{background:#111;text-align:center;padding:35px 15px;color:#999;font-size:13px;margin-top:30px}
+.details{display:none;min-height:80vh;padding:35px 7%;background:linear-gradient(120deg,#16090c,#080808)}
+.back{background:#333;color:white;border:0;padding:11px 18px;border-radius:4px;cursor:pointer;margin-bottom:25px}
+.details-layout{display:grid;grid-template-columns:260px 1fr;gap:35px;align-items:start}
+.details-poster{height:350px;border-radius:8px;background:linear-gradient(145deg,#741522,#171717);display:flex;align-items:center;justify-content:center;font-size:80px}
+.details h1{font-size:36px;margin:12px 0}
+.details p{color:#ccc;line-height:1.8}
+.metadata{color:#d6b65c;font-size:13px}
+.trailer{background:#181818;border:1px solid #333;padding:35px;text-align:center;border-radius:8px;margin-top:25px}
+.trailer strong{display:block;margin-bottom:10px}
+.notice{font-size:12px;color:#aaa}
+.empty{display:none;color:#aaa}
+footer{text-align:center;background:#111;color:#999;padding:30px;font-size:13px}
 footer strong{color:#e32636}
-.empty{color:#aaa;padding:20px;display:none}
-@media(max-width:700px){
-header{padding:0 4%;height:auto;min-height:70px;flex-wrap:wrap;gap:10px;padding-top:15px;padding-bottom:15px}
-nav{gap:12px;flex-wrap:wrap}
+@media(max-width:650px){
+header{padding:15px 4%;flex-wrap:wrap;gap:14px}
+nav{gap:11px}
 nav a{font-size:11px}
-.hero{padding:65px 7%}
-.hero h1{font-size:38px}
+.hero{padding:55px 6%}
+.hero h1{font-size:35px}
 .grid{grid-template-columns:repeat(2,1fr);gap:10px}
-.poster{height:145px}
+.poster{height:140px}
+.details-layout{grid-template-columns:1fr}
+.details-poster{height:250px}
+.details h1{font-size:29px}
 section{padding:25px 4%}
-.search{width:100%;margin-top:10px}
+.search{width:100%}
 }
 </style>
 </head>
@@ -60,18 +71,19 @@ section{padding:25px 4%}
 <header>
 <div class="logo">BLOODLINE <span>MOVIES</span></div>
 <nav>
-<a href="#home">Home</a>
-<a href="#cinema">Cinema</a>
-<a href="#discover">Discover</a>
-<a href="#creators">Creators</a>
+<a href="#" onclick="showHome()">Home</a>
+<a href="#cinema" onclick="showHome()">Cinema</a>
+<a href="#discover" onclick="showHome()">Discover</a>
+<a href="#creators" onclick="showHome()">Creators</a>
 </nav>
 </header>
 
-<div class="hero" id="home">
-<div class="tag">THE WORLD OF ENTERTAINMENT</div>
+<div id="home">
+<div class="hero">
+<small>THE WORLD OF ENTERTAINMENT</small>
 <h1>STORIES <span>WITHOUT</span> BORDERS.</h1>
-<p>Discover powerful African stories, international movies, unforgettable series and amazing creative talent from around the world.</p>
-<a href="#cinema" class="btn">EXPLORE MOVIES →</a>
+<p>Discover African stories, international movies, unforgettable series and amazing creative talent from around the world.</p>
+<a class="btn" href="#cinema">EXPLORE MOVIES</a>
 </div>
 
 <section id="cinema">
@@ -87,94 +99,115 @@ section{padding:25px 4%}
 <button onclick="setFilter('Romance',this)">Romance</button>
 <button onclick="setFilter('Premium',this)">Premium</button>
 </div>
-<div class="grid" id="movieGrid">
-<div class="card" data-category="African Drama">
-<div class="poster">🎬</div>
-<div class="info"><span class="tag-label">AFRICAN CINEMA</span><h3>African Stories</h3><p>Drama · Nollywood collection</p></div>
-</div>
-<div class="card" data-category="Action Premium">
-<div class="poster">🔥</div>
-<div class="info"><span class="tag-label">PREMIUM</span><h3>Action World</h3><p>Action · International</p></div>
-</div>
-<div class="card" data-category="Romance Drama">
-<div class="poster">❤️</div>
-<div class="info"><span class="tag-label">FREE COLLECTION</span><h3>Love & Life</h3><p>Romance · Drama</p></div>
-</div>
-<div class="card" data-category="African Premium">
-<div class="poster">🌍</div>
-<div class="info"><span class="tag-label">PREMIUM</span><h3>Global Cinema</h3><p>International films</p></div>
-</div>
-<div class="card" data-category="Drama African">
-<div class="poster">🎭</div>
-<div class="info"><span class="tag-label">AFRICAN STORIES</span><h3>Family Stories</h3><p>Drama · Family</p></div>
-</div>
-<div class="card" data-category="Action">
-<div class="poster">⚡</div>
-<div class="info"><span class="tag-label">FREE COLLECTION</span><h3>Adventure Zone</h3><p>Action · Adventure</p></div>
-</div>
-<div class="card" data-category="Romance Premium">
-<div class="poster">💛</div>
-<div class="info"><span class="tag-label">PREMIUM</span><h3>Heart Stories</h3><p>Romance · Love</p></div>
-</div>
-<div class="card" data-category="African">
-<div class="poster">🎥</div>
-<div class="info"><span class="tag-label">AFRICAN CINEMA</span><h3>New Voices</h3><p>Independent films</p></div>
-</div>
-</div>
+<div class="grid" id="movieGrid"></div>
 <p class="empty" id="empty">No matching movies found.</p>
 </section>
 
 <section id="discover">
 <div class="feature">
 <h2>BLOODLINE DISCOVER</h2>
-<p>Short films, comedy, interviews, behind-the-scenes moments and fresh entertainment from creative people around the world.</p>
-<a class="btn" href="#creators">EXPLORE DISCOVER</a>
+<p>Short films, comedy, interviews and behind-the-scenes entertainment from creative people around the world.</p>
 </div>
 </section>
 
 <section id="creators">
 <div class="feature">
 <h2>BLOODLINE CREATORS</h2>
-<p>Are you an actor, filmmaker, comedian or content creator? We want to give your talent a platform to reach the world.</p>
-<a class="btn" href="mailto:contact@bloodlinemovies.com?subject=Bloodline%20Creators%20Registration">JOIN OUR CREATIVE COMMUNITY</a>
+<p>Are you an actor, filmmaker or content creator? Join our creative community and share your talent with the world.</p>
+<a class="btn" href="mailto:contact@bloodlinemovies.com">JOIN OUR COMMUNITY</a>
 </div>
 </section>
 
 <section>
 <div class="feature">
 <h2>FREE & PREMIUM ENTERTAINMENT</h2>
-<p>Enjoy a growing entertainment catalogue with free and premium viewing experiences. Our vision is to connect filmmakers and audiences across borders.</p>
+<p>Enjoy selected free movies and exclusive premium entertainment through our planned monthly membership.</p>
+<p>Proposed Premium price: ₦5,000 / $3.99 per month.</p>
 </div>
 </section>
+</div>
+
+<div class="details" id="movieDetails">
+<button class="back" onclick="showHome()">← Back to Movies</button>
+<div class="details-layout">
+<div class="details-poster" id="detailPoster">🎬</div>
+<div>
+<div class="metadata" id="detailAccess">FREE MOVIE</div>
+<h1 id="detailTitle">Movie Title</h1>
+<div class="metadata" id="detailMeta">Drama · 2026</div>
+<p id="detailDescription"></p>
+<button class="btn" onclick="watchMovie()">▶ WATCH MOVIE</button>
+<div class="trailer">
+<strong>TRAILER & PREVIEW</strong>
+<p class="notice">Official movie trailers will appear here when added.</p>
+</div>
+</div>
+</div>
+</div>
 
 <footer>
 <strong>BLOODLINE MOVIES</strong>
 <p>Stories Without Borders.</p>
 <p>© 2026 Bloodline Movies. All Rights Reserved.</p>
-<p>Made for movie lovers around the world.</p>
 </footer>
 
 <script>
+const movies=[
+{title:"African Stories",icon:"🎬",category:"African Drama",genre:"African Drama",year:"2026",access:"FREE MOVIE",description:"Discover powerful African storytelling, rich culture and unforgettable characters. This is a sample catalogue entry."},
+{title:"Action World",icon:"🔥",category:"Action Premium",genre:"Action",year:"2026",access:"PREMIUM",description:"An exciting action collection filled with adventure and suspense. This is a sample catalogue entry."},
+{title:"Love & Life",icon:"❤️",category:"Romance Drama",genre:"Romance Drama",year:"2026",access:"FREE MOVIE",description:"Explore stories of love, family, friendship and the choices that change our lives. This is a sample catalogue entry."},
+{title:"Global Cinema",icon:"🌍",category:"African Premium",genre:"International",year:"2026",access:"PREMIUM",description:"Discover cinema from different countries and cultures around the world. This is a sample catalogue entry."},
+{title:"Family Stories",icon:"🎭",category:"Drama African",genre:"Family Drama",year:"2026",access:"FREE MOVIE",description:"Emotional stories about family, sacrifice, hope and the bonds that connect us. This is a sample catalogue entry."},
+{title:"Adventure Zone",icon:"⚡",category:"Action",genre:"Action Adventure",year:"2026",access:"FREE MOVIE",description:"Enter a world of action, excitement and unforgettable adventures. This is a sample catalogue entry."},
+{title:"Heart Stories",icon:"💛",category:"Romance Premium",genre:"Romance",year:"2026",access:"PREMIUM",description:"Premium romantic stories that celebrate love and human connection. This is a sample catalogue entry."},
+{title:"New Voices",icon:"🎥",category:"African",genre:"Independent Film",year:"2026",access:"FREE MOVIE",description:"Discover independent filmmakers and fresh creative voices from Africa. This is a sample catalogue entry."}
+];
 let currentFilter="All";
+function renderMovies(){
+let grid=document.getElementById("movieGrid");
+grid.innerHTML="";
+let query=document.getElementById("search").value.toLowerCase();
+let count=0;
+movies.forEach((movie,index)=>{
+let matchesCategory=currentFilter==="All"||movie.category.includes(currentFilter);
+let matchesSearch=movie.title.toLowerCase().includes(query);
+if(!matchesCategory||!matchesSearch)return;
+count++;
+let card=document.createElement("div");
+card.className="card";
+card.innerHTML='<div class="poster">'+movie.icon+'</div><div class="info"><span class="tag">'+movie.access+'</span><h3>'+movie.title+'</h3><p>'+movie.genre+'</p></div>';
+card.onclick=()=>openMovie(index);
+grid.appendChild(card);
+});
+document.getElementById("empty").style.display=count?"none":"block";
+}
 function setFilter(category,button){
 currentFilter=category;
 document.querySelectorAll(".filters button").forEach(b=>b.classList.remove("active"));
 button.classList.add("active");
-filterMovies();
+renderMovies();
 }
-function filterMovies(){
-let query=document.getElementById("search").value.toLowerCase();
-let cards=document.querySelectorAll(".card");
-let count=0;
-cards.forEach(card=>{
-let matchesCategory=currentFilter==="All"||card.dataset.category.includes(currentFilter);
-let matchesSearch=card.innerText.toLowerCase().includes(query);
-let show=matchesCategory&&matchesSearch;
-card.style.display=show?"block":"none";
-if(show)count++;
-});
-document.getElementById("empty").style.display=count?"none":"block";
+function filterMovies(){renderMovies()}
+function openMovie(index){
+let movie=movies[index];
+document.getElementById("detailPoster").innerText=movie.icon;
+document.getElementById("detailAccess").innerText=movie.access;
+document.getElementById("detailTitle").innerText=movie.title;
+document.getElementById("detailMeta").innerText=movie.genre+" · "+movie.year;
+document.getElementById("detailDescription").innerText=movie.description;
+document.getElementById("home").style.display="none";
+document.getElementById("movieDetails").style.display="block";
+window.scrollTo(0,0);
 }
+function showHome(){
+document.getElementById("movieDetails").style.display="none";
+document.getElementById("home").style.display="block";
+window.scrollTo(0,0);
+}
+function watchMovie(){
+alert("Movie playback is coming soon. Official licensed video content will be added before launch.");
+}
+renderMovies();
 </script>
 </body>
 </html>
