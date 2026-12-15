@@ -1,0 +1,138 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Bloodline Movies | Admin Dashboard</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#090909;color:white;font-family:Arial,sans-serif}
+header{background:#151515;padding:22px;text-align:center;border-bottom:2px solid #a81717}
+.logo{font-size:24px;font-weight:bold;color:#e6b84a}
+header p{color:#aaa}
+main{max-width:1000px;margin:30px auto;padding:15px}
+.panel{background:#181818;border:1px solid #383838;border-radius:12px;padding:22px;margin-bottom:20px}
+h2,h3{color:#e6b84a}
+input{width:100%;padding:13px;margin:10px 0 18px;background:#090909;border:1px solid #555;color:white;border-radius:6px}
+label{color:#ddd}
+button{background:#a81717;color:white;border:0;padding:12px 18px;border-radius:6px;cursor:pointer;margin:5px}
+button:hover{background:#d52a2a}
+.green{background:#176b37}
+.grey{background:#444}
+.hidden{display:none}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:12px}
+.stat{background:#252525;padding:20px;border-radius:9px}
+.stat strong{display:block;color:#e6b84a;font-size:25px;margin-top:10px}
+.item{background:#252525;padding:16px;margin:12px 0;border-radius:8px}
+.note{color:#aaa;font-size:13px;line-height:1.6}
+footer{text-align:center;color:#888;padding:25px}
+</style>
+</head>
+<body>
+
+<header>
+<div class="logo">BLOODLINE MOVIES</div>
+<p>OWNER ADMINISTRATION PORTAL</p>
+</header>
+
+<main>
+
+<div id="login" class="panel">
+<h2>Administrator Login</h2>
+<p>Private administration area for Bloodline Movies.</p>
+<label>Administrator Email</label>
+<input type="email" id="email" placeholder="Admin email">
+<label>Administrator Password</label>
+<input type="password" id="password" placeholder="Admin password">
+<button onclick="adminPreview()">Login Preview</button>
+<p class="note">DEMO ONLY: This login is not secured or connected to real administrator authentication. Do not enter real credentials.</p>
+</div>
+
+<div id="dashboard" class="hidden">
+
+<div class="panel">
+<h2>Welcome, Platform Owner 👑</h2>
+<p>Manage the Bloodline Movies creative community.</p>
+</div>
+
+<div class="grid">
+<div class="stat">Registered Creators<strong>0</strong></div>
+<div class="stat">Pending Submissions<strong>0</strong></div>
+<div class="stat">Approved Movies<strong>0</strong></div>
+<div class="stat">Platform Revenue<strong>₦0</strong></div>
+</div>
+
+<div class="panel">
+<h2>Creator Management</h2>
+<div class="item">
+<h3>Registered Creators</h3>
+<p>No creator records available yet.</p>
+<button onclick="demoMessage()">View Creators</button>
+</div>
+</div>
+
+<div class="panel">
+<h2>Movie & Video Submissions</h2>
+<div class="item">
+<h3>Pending Reviews</h3>
+<p>No submissions waiting for review.</p>
+<button onclick="demoMessage()">Review Submissions</button>
+</div>
+<div class="item">
+<h3>Approved Content</h3>
+<p>Approved movies and videos will appear here.</p>
+</div>
+<div class="item">
+<h3>Rejected Content</h3>
+<p>Rejected submissions will appear here.</p>
+</div>
+</div>
+
+<div class="panel">
+<h2>Monetization Management</h2>
+<p>Monitor creator earnings and platform revenue.</p>
+<p class="note">Payment processing and revenue reports will be connected later.</p>
+<button onclick="demoMessage()">View Earnings</button>
+</div>
+
+<div class="panel">
+<h2>Subscription Management</h2>
+<p>Manage future premium memberships and subscription payments.</p>
+<p class="note">Premium price proposal: ₦5,000 / $3.99 monthly.</p>
+</div>
+
+<div class="panel">
+<h2>Platform Settings</h2>
+<p>Manage the platform's content rules, creator policies and administration.</p>
+<button onclick="demoMessage()">Platform Settings</button>
+</div>
+
+<button class="grey" onclick="logout()">Logout Preview</button>
+
+</div>
+</main>
+
+<footer>
+BLOODLINE MOVIES | STORIES WITHOUT BORDERS
+<p>© 2026 All rights reserved.</p>
+</footer>
+
+<script>
+function adminPreview(){
+alert("DEMO ONLY: Real administrator authentication has not been connected.");
+document.getElementById("login").classList.add("hidden");
+document.getElementById("dashboard").classList.remove("hidden");
+}
+function logout(){
+document.getElementById("dashboard").classList.add("hidden");
+document.getElementById("login").classList.remove("hidden");
+document.getElementById("password").value="";
+}
+function demoMessage(){
+alert("This management feature will become operational after backend integration.");
+}
+</script>
+
+</body>
+</html>
